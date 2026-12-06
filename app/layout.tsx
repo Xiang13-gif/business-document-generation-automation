@@ -5,7 +5,7 @@ import { AppShell } from "@/components/app-shell";
 export const metadata: Metadata = {
   title: "Business Document Generation Automation",
   description:
-    "A senior banking BA portfolio case for evidence-grounded credit memo generation, rule governance, data lineage, value realization, and release assurance."
+    "Generate a mock credit memo and checklist, trace each material input, and see what blocks approval when evidence is missing."
 };
 
 export default function RootLayout({

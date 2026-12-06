@@ -159,13 +159,13 @@ export default function HomePage() {
               Generate Credit Memo
               <ArrowRight className="h-4 w-4" />
             </Button>
-            <Button href="/rules" variant="secondary">
-              Explore Rule Governance
+            <Button href="/checklist" variant="secondary">
+              Open document checklist
             </Button>
           </>
         }
-        description="A senior-level Banking Business Analyst / Product Owner portfolio case that connects evidence-grounded credit memo generation, business rule governance, critical data lineage, control assurance, measurable value, and release ownership."
-        eyebrow="Commercial Credit Transformation Portfolio"
+        description="Generate a mock credit memo and checklist, trace each material input, and see what blocks approval when evidence is missing."
+        eyebrow="Commercial credit documentation demo · Mock data"
         title="Business Document Generation Automation"
       />
 
@@ -186,20 +186,18 @@ export default function HomePage() {
                 <Building2 className="h-5 w-5" />
               </div>
               <div>
-                <h2 className="text-xl font-semibold">End-to-End Credit Transformation Case</h2>
+                <h2 className="text-xl font-semibold">Take one memo from draft to review</h2>
                 <p className="mt-3 max-w-4xl text-sm leading-6 text-muted-foreground">
-                  This project models how a commercial credit team can move from fragmented document follow-up to a
-                  governed decision platform: generate evidence-grounded submissions, control rules and data, manage
-                  policy exceptions, prove release readiness, and measure whether the product delivers value.
+                  Start with a blocked case in the Credit Memo Studio. Compare it with an evidence-ready case, then use the checklist and data lineage to understand what a reviewer needs before signing off.
                 </p>
               </div>
             </div>
             <div className="mt-5 grid gap-3 md:grid-cols-4">
               {[
-                "Evidence-grounded document generation",
-                "Rule and data governance",
-                "Value and roadmap ownership",
-                "Release and operational assurance"
+                "Source evidence",
+                "Rule-driven checklist",
+                "Missing-evidence blockers",
+                "Human review and version comparison"
               ].map((item) => (
                 <div className="rounded-lg border bg-muted/30 p-4 text-sm font-medium" key={item}>
                   {item}
